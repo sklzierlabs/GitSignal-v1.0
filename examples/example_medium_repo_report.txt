@@ -1,0 +1,24 @@
+====================
+GITSIGNAL REPORT
+====================
+
+Repository: flask
+URL: https://github.com/pallets/flask
+Stars: 71632
+Issues: 3
+
+SCORES
+--------------------
+Health Score: 95
+Documentation Score: 80
+Contributor Score: 80
+Overall Score: 86.0
+
+RISKS
+--------------------
+- License clarity risk detected
+
+RECOMMENDATIONS
+-----------------------
+- Repo requires a LICENSE document.
+- Repo requires a Contributing guide document.

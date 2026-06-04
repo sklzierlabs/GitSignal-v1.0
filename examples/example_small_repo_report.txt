@@ -1,0 +1,33 @@
+====================
+GITSIGNAL REPORT
+====================
+
+Repository: Hello-World
+URL: https://github.com/octocat/Hello-World
+Stars: 3612
+Issues: 5984
+
+SCORES
+--------------------
+Health Score: 45
+Documentation Score: 50
+Contributor Score: 80
+Overall Score: 55.5
+
+RISKS
+--------------------
+- Maintenance risk detected
+- Abandonment risk detected
+- Backlog risk detected
+- README documentation risk detected
+- License clarity risk detected
+
+RECOMMENDATIONS
+-----------------------
+- Needs improvement
+- Repo requires a README document.
+- Repo requires a LICENSE document.
+- Repo requires a Contributing guide document.
+- Enhance recent activity to reduce abandonment risk.
+- Review and triage open issues to reduce backlog risk
+- Enhance project documentation

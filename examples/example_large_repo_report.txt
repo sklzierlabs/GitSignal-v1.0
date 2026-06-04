@@ -1,0 +1,25 @@
+====================
+GITSIGNAL REPORT
+====================
+
+Repository: vscode
+URL: https://github.com/microsoft/vscode
+Stars: 185759
+Issues: 18408
+
+SCORES
+--------------------
+Health Score: 80
+Documentation Score: 80
+Contributor Score: 100
+Overall Score: 85.0
+
+RISKS
+--------------------
+- Backlog risk detected
+- License clarity risk detected
+
+RECOMMENDATIONS
+-----------------------
+- Repo requires a LICENSE document.
+- Review and triage open issues to reduce backlog risk

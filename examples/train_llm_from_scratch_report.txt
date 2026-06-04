@@ -1,0 +1,23 @@
+====================
+GITSIGNAL REPORT
+====================
+
+Repository: train-llm-from-scratch
+URL: https://github.com/FareedKhan-dev/train-llm-from-scratch
+Stars: 4180
+Issues: 7
+
+SCORES
+--------------------
+Health Score: 100
+Documentation Score: 100
+Contributor Score: 80
+Overall Score: 95.0
+
+RISKS
+--------------------
+- No major risks detected
+
+RECOMMENDATIONS
+-----------------------
+- Repo requires a Contributing guide document.

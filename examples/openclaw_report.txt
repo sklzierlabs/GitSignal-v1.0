@@ -1,0 +1,23 @@
+====================
+GITSIGNAL REPORT
+====================
+
+Repository: openclaw
+URL: https://github.com/openclaw/openclaw
+Stars: 376578
+Issues: 7420
+
+SCORES
+--------------------
+Health Score: 85
+Documentation Score: 100
+Contributor Score: 100
+Overall Score: 94.0
+
+RISKS
+--------------------
+- Backlog risk detected
+
+RECOMMENDATIONS
+-----------------------
+- Review and triage open issues to reduce backlog risk
